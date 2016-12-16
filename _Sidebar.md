@@ -1,1 +1,1 @@
-Sidebar
+Sample text
