@@ -154,49 +154,49 @@
 * socket: UDP
 * parameters: 4 bytes ( uint32, game )
 
-### 0x31
+### 0x32
 * description: send game data
 * sender: server
 * socket: UDP
 * parameters: 4 bytes ( uint32, tick ) + 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, owner id ) + 4 bytes ( uint32, x ) + 4 bytes( uint32, y ) + 1 byte ( uint8, HP ) + 1 byte ( uint8, worm id ) + 2 bytes ( uint16, speed horizontal ) + 2 bytes ( uint16, speed vertical ) }
 
-### 0x32
+### 0x33
 * description: your move
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( uint8, worm )
 
-### 0x33
+### 0x34
 * description: get time left
 * sender: client
 * socket: UDP
 * parameters: 4 bytes ( uint32, game )
 
-### 0x34
+### 0x35
 * description: send time left
 * sender: server
 * socket: UDP
 * parameters: 4 bytes ( uint32, tick ) + 1 byte ( uint8, seconds )
 
-### 0x35
+### 0x36
 * description: end move
 * sender: server
 * socket: TCP
 * parameters: none
 
-### 0x36
+### 0x37
 * description: jump
 * sender: client
 * socket: TCP
 * parameters: none
 
-### 0x37
+### 0x38
 * description: move left switch
 * sender: client
 * socket: TCP
 * parameters: none
 
-### 0x38
+### 0x39
 * description: move right switch
 * sender: client
 * socket: TCP
