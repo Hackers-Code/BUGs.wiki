@@ -1,9 +1,9 @@
 # Map file format
-## metadata
+## Metadata
 1. width ( 4 bytes - uint32 )
 1. height ( 4 bytes - uint32 )
 
-## data
+## Data
 ### Spawn point
 * 0x01 + 4 bytes ( x ) + 4 bytes ( y )
 
