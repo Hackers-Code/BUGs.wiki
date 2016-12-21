@@ -143,7 +143,7 @@
 
 ## Game instructions
 ### 0x30
-* description: game started, physics
+* description: game started
 * sender: server
 * socket: TCP
 * parameters: none
