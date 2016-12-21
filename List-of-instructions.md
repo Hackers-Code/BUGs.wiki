@@ -5,180 +5,215 @@
 * sender: server
 * socket: TCP
 * parameters: none
+
 ### 0x01
 * description: reserve nickname
 * sender: client
 * socket: TCP
 * parameters: 20 bytes ( string, nickname )
+
 ### 0x02
 * description: nickname status
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
+
 ### 0x03
 * description: leave lobby / game
 * sender: client
 * socket: TCP
 * parameters: none
+
 ## Server instructions
 ### 0x10
 * description: list games looking for players
 * sender: client
 * socket: TCP
 * parameters: none
+
 ### 0x11
 * description: list games looking for players
 * sender: server
 * socket: TCP
 * parameters: 4 bytes ( uint32, count ) + $count * { 4 bytes ( uint32, id ) + 20 bytes ( string, name ) }
+
 ## Room instructions
 ### 0x20
 * description: create room
 * sender: client
 * socket: TCP
 * parameters: 20 bytes ( string, name ) + 1 byte ( uint8, length ) + $length bytes ( string, password )
+
 ### 0x21
 * description: create room status
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
+
 ### 0x22
 * description: set game physics ( optional )
 * sender: client
 * socket: TCP
 * parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( uint16, jump height ) + 2 bytes ( uint16, max speed vertical ) + 2 bytes ( uint16, max speed horizontal )
+
 ### 0x23
 * description: set game physics status
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
+
 ### 0x24
 * description: set game configuration 
 * sender: client
 * socket: TCP
 * parameters: 4 bytes ( uint32, map ) + 1 byte ( uint8, players, must equal 2, 3 or 4 )
+
 ### 0x25
 * description: set game configuration status
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
+
 ### 0x26
 * description: join game
 * sender: client
 * socket: TCP
 * parameters: 4 bytes ( uint32, id ) + 1 byte ( uint8, length ) + $length bytes ( string, password ) 
+
 ### 0x27
 * description: join game status
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
+
 ### 0x28
 * description: get lobby information
 * sender: client
 * socket: TCP
 * parameters: none
+
 ### 0x29
 * description: lobby information
 * sender: server
 * socket: TCP
 * parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( uint16, jump height ) + 2 bytes ( uint16, max speed vertical ) + 2 bytes ( uint16, max speed horizontal ) + 1 byte ( uint8, required players number ) + 1 byte ( uint8, ready players )
+
 ### 0x2A
 * description: set character properties
 * sender: client
 * socket: TCP
 * parameters: 1 byte ( uint8, colour ) + 1 byte ( uint8, mask )
+
 ### 0x2B
 * description: set character properties status
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
+
 ### 0x2C
 * description: switch ready
 * sender: client
 * socket: TCP
 * parameters: none
+
 ### 0x2D
 * description: switch ready status
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
+
 ### 0x2E
 * description: list players in lobby
 * sender: client
 * socket: TCP
 * parameters: none
+
 ### 0x2F
 * description: list players in lobby
 * sender: client
 * socket: TCP
 * parameters: 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) }
+
 ## Game instructions
 ### 0x30
 * description: game started, physics
 * sender: server
 * socket: TCP
 * parameters: none
+
 ### 0x31
 * description: get game data
 * sender: client
 * socket: UDP
 * parameters: 4 bytes ( uint32, game )
+
 ### 0x31
 * description: send game data
 * sender: server
 * socket: UDP
 * parameters: 4 bytes ( uint32, tick ) + 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, owner id ) + 4 bytes ( uint32, x ) + 4 bytes( uint32, y ) + 1 byte ( uint8, HP ) + 1 byte ( uint8, worm id ) + 2 bytes ( uint16, speed horizontal ) + 2 bytes ( uint16, speed vertical ) }
+
 ### 0x32
 * description: your move
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( uint8, worm )
+
 ### 0x33
 * description: get time left
 * sender: client
 * socket: UDP
 * parameters: 4 bytes ( uint32, game )
+
 ### 0x34
 * description: send time left
 * sender: server
 * socket: UDP
 * parameters: 4 bytes ( uint32, tick ) + 1 byte ( uint8, seconds )
+
 ### 0x35
 * description: end move
 * sender: server
 * socket: TCP
 * parameters: none
+
 ### 0x36
 * description: jump
 * sender: client
 * socket: TCP
 * parameters: none
+
 ### 0x37
 * description: move left switch
 * sender: client
 * socket: TCP
 * parameters: none
+
 ### 0x38
 * description: move right switch
 * sender: client
 * socket: TCP
 * parameters: none
+
 ## errors
 ### 0xe0
 * description: unknown opcode
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
+
 ### 0xe1
 * description: bad parameters
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
+
 ### 0xe2
 * description: server error
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
+
 ### 0xe3
 * description: unexpected opcode
 * sender: server
