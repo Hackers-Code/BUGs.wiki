@@ -195,7 +195,7 @@
 * socket: TCP
 * parameters: none
 
-## errors
+## Errors
 ### 0xe0
 * description: unknown opcode
 * sender: server
