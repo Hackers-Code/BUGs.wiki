@@ -1,10 +1,15 @@
 # List of instructions
 ## Table of contents
-[Client instructions]()
-[Server instructions]()
-[Room instructions]()
-[Game instructions]()
-[Errors]()
+[Client instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#client-instructions)
+
+[Server instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#server-instructions)
+
+[Room instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#room-instructions)
+
+[Game instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#game-instructions)
+
+[Errors](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#errors)
+
 ## Client instructions
 ### 0x00
 * description: kick from server
