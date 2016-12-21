@@ -73,7 +73,7 @@
 * description: set game configuration 
 * sender: client
 * socket: TCP
-* parameters: 4 bytes ( uint32, map ) + 1 byte ( uint8, players, must equal 2, 3 or 4 )
+* parameters: 4 bytes ( uint32, map ) + 1 byte ( uint8, players )
 
 ### 0x25
 * description: set game configuration status
