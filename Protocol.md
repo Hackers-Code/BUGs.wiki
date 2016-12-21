@@ -1,26 +1,15 @@
 # Protocol instructions
-## All instructions
-1. [All instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions)
-
-## Categories
-1. [Client instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#client-instructions)
-2. [Server instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#server-instructions)
-3. [Room instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#room-instructions)
-4. [Game instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#game-instructions)
-5. [Errors](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#errors)
-
-## Single instructions
-###Client instructions
+##Client instructions
 1. [0x0](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x00)
 2. [0x1](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x01)
 3. [0x2](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x02)
 4. [0x3](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x03)
 
-###Server instructions
+##Server instructions
 1. [0x10](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x10)
 2. [0x11](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x11)
 
-###Room instructions
+##Room instructions
 1. [0x20](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x20)
 2. [0x21](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x21)
 3. [0x22](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x22)
@@ -38,8 +27,7 @@
 15. [0x2e](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x2e)
 16. [0x2f](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x2f)
 
-
-###Game instructions
+##Game instructions
 1. [0x30](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x30)
 2. [0x31](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x31)
 3. [0x32](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x32)
@@ -50,7 +38,7 @@
 8. [0x37](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x37)
 9. [0x38](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x38)
 
-###Errors
+##Errors
 1. [0xe0](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0xe0)
 2. [0xe1](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0xe1)
 3. [0xe2](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0xe2)
