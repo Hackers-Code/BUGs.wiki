@@ -1,12 +1,14 @@
 # Protocol instructions
 ## All instructions
 1. [All instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions)
+
 ## Categories
 1. [Client instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#client-instructions)
 2. [Server instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#server-instructions)
 3. [Room instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#room-instructions)
 4. [Game instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#game-instructions)
 5. [Errors](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#errors)
+
 ## Single instructions
 ###Client instructions
 1. [0x0](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#0x00)
