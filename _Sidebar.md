@@ -1,1 +1,2 @@
-Sample text
+`while(true)
+continue;`
