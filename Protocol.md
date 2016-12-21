@@ -1,10 +1,2 @@
-# Creepy-crawlies protocol
-## 0x00
-
-sent by: server
-
-connection type: TCP
-
-meaning: kick client from server
-
-## 0x01
+# List of all protocol instructions
+[LINK](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions)
