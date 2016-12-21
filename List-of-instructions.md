@@ -25,7 +25,7 @@
 * socket: TCP
 * parameters: 1 byte ( boolean, status )
 
-### 0x03 //to do
+### 0x03
 * description: leave lobby / game
 * sender: client
 * socket: TCP
