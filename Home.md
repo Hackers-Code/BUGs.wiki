@@ -1,4 +1,4 @@
-Welcome to the Creepy-crawlies wiki!
+Welcome to the Creepy-crawlies wiki! Here you can find documentations of our network protocol and file formats.
 
 # Protocol
-[LINK](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Protocol)
+[General informations](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Protocol)
