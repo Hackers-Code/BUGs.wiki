@@ -35,7 +35,7 @@
 * description: kick from lobby / game
 * sender: server
 * socket: TCP
-* parameters: 60 bytes ( string, reason )
+* parameters: 30 bytes ( string, reason )
 
 ## Server instructions
 ### 0x10
