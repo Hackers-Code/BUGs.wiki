@@ -11,7 +11,7 @@
 * description: kick from server
 * sender: server
 * socket: TCP
-* parameters: none
+* parameters: 1 byte ( uint8, length ) + $length bytes ( string, reason )
 
 ### 0x01
 * description: reserve nickname
