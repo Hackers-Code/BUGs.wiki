@@ -143,7 +143,7 @@
 
 ### 0x2F
 * description: list players in lobby
-* sender: client
+* sender: server
 * socket: TCP
 * parameters: 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) }
 
