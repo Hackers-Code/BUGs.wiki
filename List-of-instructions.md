@@ -31,6 +31,12 @@
 * socket: TCP
 * parameters: none
 
+### 0x04
+* description: kick from lobby / game
+* sender: server
+* socket: TCP
+* parameters: 60 bytes ( string, reason )
+
 ## Server instructions
 ### 0x10
 * description: list games looking for players
