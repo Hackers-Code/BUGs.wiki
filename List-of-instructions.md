@@ -169,7 +169,7 @@
 ### 0x33
 * description: your move
 * sender: server
-* socket: UDP
+* socket: TCP
 * parameters: 1 byte ( uint8, worm )
 
 ### 0x34
