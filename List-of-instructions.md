@@ -169,13 +169,13 @@
 ### 0x33
 * description: your move
 * sender: server
-* socket: TCP
+* socket: UDP
 * parameters: 1 byte ( uint8, worm )
 
 ### 0x34
 * description: client UDP port
 * sender: client
-* socket: TCP
+* socket: UDP
 * parameters: 2 bytes ( uint16, port )
 
 ### 0x35
@@ -187,25 +187,25 @@
 ### 0x36
 * description: end move
 * sender: server
-* socket: TCP
+* socket: UDP
 * parameters: none
 
 ### 0x37
 * description: jump
 * sender: client
-* socket: TCP
+* socket: UDP
 * parameters: none
 
 ### 0x38
 * description: move left switch
 * sender: client
-* socket: TCP
+* socket: UDP
 * parameters: none
 
 ### 0x39
 * description: move right switch
 * sender: client
-* socket: TCP
+* socket: UDP
 * parameters: none
 
 ## Errors
