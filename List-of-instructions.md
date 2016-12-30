@@ -115,7 +115,7 @@
 * description: set character properties
 * sender: client
 * socket: TCP
-* parameters: 1 byte ( uint8, colour ) + 1 byte ( uint8, mask )
+* parameters: 1 byte ( uint8, colour R ) + 1 byte ( uint8, colour G ) + 1 byte ( uint8, colour B ) + 1 byte ( uint8, mask )
 
 ### 0x2B
 * description: set character properties status
