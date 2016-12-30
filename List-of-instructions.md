@@ -175,7 +175,7 @@
 ### 0x34
 * description: client UDP port
 * sender: client
-* socket: UDP
+* socket: TCP
 * parameters: 2 bytes ( uint16, port )
 
 ### 0x35
