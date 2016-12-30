@@ -6,5 +6,5 @@ Welcome to the Creepy-crawlies wiki! Here you can find documentations of our net
 # Map file format ( *.map )
 [Details](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Map-file-format)
 
-# Colours and masks numbers
-[List](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Masks-and-colours-structure)
+# Masks list
+[List](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Masks-list)
