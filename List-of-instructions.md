@@ -109,7 +109,7 @@
 * description: lobby information
 * sender: server
 * socket: TCP
-* parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( uint16, jump height ) + 2 bytes ( uint16, max speed vertical ) + 2 bytes ( uint16, max speed horizontal ) + 1 byte ( uint8, required players number ) + 1 byte ( uint8, ready players )
+* parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( uint16, jump height ) + 2 bytes ( uint16, max speed vertical ) + 2 bytes ( uint16, max speed horizontal ) + 1 byte ( uint8, required players number )
 
 ### 0x2A
 * description: set character properties
@@ -145,7 +145,7 @@
 * description: list players in lobby
 * sender: server
 * socket: TCP
-* parameters: 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) }
+* parameters: 1 byte ( uint8, ready players ) + 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) }
 
 ## Game instructions
 ### 0x30
