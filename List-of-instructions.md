@@ -187,7 +187,7 @@
 ### 0x36
 * description: end move
 * sender: server
-* socket: UDP
+* socket: TCP
 * parameters: none
 
 ### 0x37
