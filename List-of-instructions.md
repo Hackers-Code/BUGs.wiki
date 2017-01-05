@@ -155,10 +155,10 @@
 * parameters: none
 
 ### 0x31
-* description: map loaded
+* description: client UDP port
 * sender: client
 * socket: TCP
-* parameters: none
+* parameters: 2 bytes ( uint16, port )
 
 ### 0x32
 * description: send game data
@@ -171,12 +171,6 @@
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( uint8, worm )
-
-### 0x34
-* description: client UDP port
-* sender: client
-* socket: TCP
-* parameters: 2 bytes ( uint16, port )
 
 ### 0x35
 * description: send time left
