@@ -41,7 +41,7 @@
 * description: send id
 * sender: server
 * socket: TCP
-* parameters: 4 byte ( uint32 id )
+* parameters: 4 bytes ( uint32, id )
 
 ## Server instructions
 ### 0x10
