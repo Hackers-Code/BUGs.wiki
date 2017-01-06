@@ -43,6 +43,12 @@
 * socket: TCP
 * parameters: 4 bytes ( uint32, id )
 
+### 0x06
+* description: start UDP
+* sender: client
+* socket: UDP
+* parameters: 4 bytes ( uint32, id )
+
 ## Server instructions
 ### 0x10
 * description: list games looking for players
@@ -161,10 +167,10 @@
 * parameters: none
 
 ### 0x31
-* description: start UDP
+* description: map loaded
 * sender: client
-* socket: UDP
-* parameters: 4 bytes ( uint32, id )
+* socket: TCP
+* parameters: none
 
 ### 0x32
 * description: send game data
