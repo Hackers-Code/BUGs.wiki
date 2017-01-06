@@ -37,6 +37,12 @@
 * socket: TCP
 * parameters: 1 byte ( uint8, length ), $length bytes ( string, reason )
 
+### 0x04
+* description: send id
+* sender: server
+* socket: TCP
+* parameters: 4 byte ( uint32 id )
+
 ## Server instructions
 ### 0x10
 * description: list games looking for players
