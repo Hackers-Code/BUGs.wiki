@@ -1,6 +1,6 @@
 # Map file format
 ## Metadata
-1. signature ( 4 bytes - uint32, must be 0x00 + 0x6d + 0x61 + 0x70 )
+1. signature ( 4 bytes - uint32, must be 0x006d6170 )
 1. version ( 1 byte - uint8, must be 0x01 )
 1. compression ( 1 byte - uint8, must be 0x00 )
 1. reserved (1 byte - uint8, must be 0x00 )
