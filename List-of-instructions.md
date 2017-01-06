@@ -164,7 +164,7 @@
 * description: start UDP
 * sender: client
 * socket: UDP
-* parameters: none
+* parameters: 4 bytes ( uint32, id )
 
 ### 0x32
 * description: send game data
