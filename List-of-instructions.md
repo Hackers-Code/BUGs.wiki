@@ -155,10 +155,10 @@
 * parameters: none
 
 ### 0x31
-* description: client UDP port
+* description: start UDP
 * sender: client
-* socket: TCP
-* parameters: 2 bytes ( uint16, port )
+* socket: UDP
+* parameters: none
 
 ### 0x32
 * description: send game data
