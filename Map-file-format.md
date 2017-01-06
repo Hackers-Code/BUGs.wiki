@@ -1,7 +1,11 @@
 # Map file format
 ## Metadata
-0x00 + 0x6d + 0x61 + 0x70 + 0x01 ( version, must be 1 ) + 0x00 ( compression, must be 0 ) + 0x00 ( reserved ) + 0x00 ( reserved )
+0x00 + 0x6d + 0x61 + 0x70
 
+1. version ( version, must be 0x01 )
+1. compression ( must be 0x00 )
+1. reserved ( must be 0x00 )
+1. reserved ( must be 0x00 )
 1. width ( 4 bytes - uint32 )
 1. height ( 4 bytes - uint32 )
 
