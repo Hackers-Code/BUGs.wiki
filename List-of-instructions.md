@@ -37,7 +37,7 @@
 * socket: TCP
 * parameters: 1 byte ( uint8, length ), $length bytes ( string, reason )
 
-### 0x04
+### 0x05
 * description: send id
 * sender: server
 * socket: TCP
