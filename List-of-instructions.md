@@ -49,6 +49,12 @@
 * socket: UDP
 * parameters: 4 bytes ( uint32, id )
 
+### 0x07
+* description: confirm UDP
+* sender: server
+* socket: UDP
+* parameters: none
+
 ## Server instructions
 ### 0x10
 * description: list games looking for players
