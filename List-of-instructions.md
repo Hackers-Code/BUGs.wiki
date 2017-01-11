@@ -182,7 +182,7 @@
 * description: send game data
 * sender: server
 * socket: UDP
-* parameters: 4 bytes ( uint32, tick ) + 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, owner id ) + 4 bytes ( uint32, x ) + 4 bytes( uint32, y ) + 1 byte ( uint8, HP ) + 1 byte ( uint8, worm id ) + 2 bytes ( uint16, speed horizontal ) + 2 bytes ( uint16, speed vertical ) }
+* parameters: 4 bytes ( uint32, tick ) + 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, owner id ) + 4 bytes ( uint32, x ) + 4 bytes( uint32, y ) + 1 byte ( uint8, HP ) + 1 byte ( uint8, worm id ) + 2 bytes ( int16, speed horizontal ) + 2 bytes ( int16, speed vertical ) }
 
 ### 0x33
 * description: your move
