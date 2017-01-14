@@ -1,10 +1,6 @@
-Welcome to the Creepy-crawlies wiki! Here you can find documentations of our network protocol and file formats.
+Welcome to the Creepy-crawlies wiki.
 
-# Protocol
-[List of instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions)
-
-# Map file format ( *.map )
-[Details](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Map-file-format)
-
-# Masks list
-[List](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Masks-list)
+# Table of contents
+1. [Protocol](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions)
+1. [*.map file format](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Map-file-format)
+1. [Masks list](https://github.com/Hackers-Code/Creepy-crawlies/wiki/Masks-list)
