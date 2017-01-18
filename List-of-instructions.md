@@ -238,9 +238,3 @@
 * sender: server
 * socket: TCP
 * parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
-
-### 0xe3
-* description: unexpected opcode
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
