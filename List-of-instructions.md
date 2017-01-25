@@ -115,7 +115,7 @@
 * description: join game status
 * sender: server
 * socket: TCP
-* parameters: 1 byte ( boolean, status )
+* parameters: 1 byte ( boolean, status ) + 1 byte ( uint8, player id )
 
 ### 0x28
 * description: get lobby information
