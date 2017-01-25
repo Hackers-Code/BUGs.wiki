@@ -7,4 +7,4 @@ Resources are available at [game HTTP server](http://185.84.136.151:31338)
 Routings:
 
 * /  -  lists all available resources
-* /maps
+* /maps/list.json  -  lists all available map (uri may change, always check resources list before)
