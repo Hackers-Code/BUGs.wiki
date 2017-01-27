@@ -55,6 +55,12 @@
 * socket: UDP
 * parameters: none
 
+### 0x08
+* description: keep alive UDP socket
+* sender: server
+* socket: UDP
+* parameters: none
+
 ## Server instructions
 ### 0x10
 * description: list games looking for players
