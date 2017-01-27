@@ -85,7 +85,7 @@
 * description: set game physics ( optional )
 * sender: client
 * socket: TCP
-* parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( uint16, jump height ) + 2 bytes ( uint16, max speed vertical ) + 2 bytes ( uint16, max speed horizontal )
+* parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( uint16, jump height ) + 2 bytes ( uint16, max speed Y ) + 2 bytes ( uint16, max speed X)
 
 ### 0x23
 * description: set game physics status
@@ -127,7 +127,7 @@
 * description: lobby information
 * sender: server
 * socket: TCP
-* parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed vertical ) + 2 bytes ( uint16, max speed horizontal ) + 1 byte ( uint8, required players number )
+* parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y) + 2 bytes ( uint16, max speed X ) + 1 byte ( uint8, required players number )
 
 ### 0x2A
 * description: set character properties
@@ -182,7 +182,7 @@
 * description: send game data
 * sender: server
 * socket: UDP
-* parameters: 4 bytes ( uint32, tick ) + 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, owner id ) + 4 bytes ( uint32, x ) + 4 bytes( uint32, y ) + 1 byte ( uint8, HP ) + 1 byte ( uint8, worm id ) + 2 bytes ( int16, speed horizontal ) + 2 bytes ( int16, speed vertical ) }
+* parameters: 4 bytes ( uint32, tick ) + 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, owner id ) + 4 bytes ( uint32, x ) + 4 bytes( uint32, y ) + 1 byte ( uint8, HP ) + 1 byte ( uint8, worm id ) + 2 bytes ( int16, speed X) + 2 bytes ( int16, speed Y) }
 
 ### 0x33
 * description: next turn
