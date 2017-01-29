@@ -226,6 +226,12 @@
 * socket: UDP
 * parameters: none
 
+### 0x40
+* description: end of game
+* sender: server
+* socket: TCP
+* parameters: 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, player ) }
+
 ## Errors
 ### 0xe0
 * description: unknown opcode
