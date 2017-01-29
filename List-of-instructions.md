@@ -227,7 +227,7 @@
 * parameters: none
 
 ### 0x3A
-* description: end of game
+* description: end of game, send players ( 1st place - last place )
 * sender: server
 * socket: TCP
 * parameters: 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, player ) }
