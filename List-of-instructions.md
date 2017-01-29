@@ -232,6 +232,8 @@
 * socket: TCP
 * parameters: 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, player ) }
 
+## Warfare
+
 ## Errors
 ### 0xe0
 * description: unknown opcode
