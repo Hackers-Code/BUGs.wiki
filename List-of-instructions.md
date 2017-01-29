@@ -226,7 +226,7 @@
 * socket: UDP
 * parameters: none
 
-### 0x40
+### 0x3A
 * description: end of game
 * sender: server
 * socket: TCP
