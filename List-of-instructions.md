@@ -239,6 +239,17 @@
 * parameters: 1 byte ( int8, angle, if angle > 0 server will add 2 to angle, if angle < 0 server will subtract 2 from angle )
 
 ## Warfare
+### 0x40
+* description: get weapons
+* sender: client
+* socket: UDP
+* parameters: none
+
+### 0x41
+* description: send weapons
+* sender: server
+* socket: UDP
+* parameters: 4 byte ( uint32, count ) + $count * { 1 byte ( uint8, id ) + 1 byte ( uint8, usages ) }
 
 ## Errors
 ### 0xe0
