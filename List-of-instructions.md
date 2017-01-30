@@ -251,6 +251,12 @@
 * socket: UDP
 * parameters: 4 byte ( uint32, count ) + $count * { 1 byte ( uint8, id ) + 1 byte ( uint8, usages ) }
 
+### 0x42
+* description: use weapon
+* sender: server
+* socket: UDP
+* parameters: 1 byte ( uint8, weapon_id ) + 1 byte ( additional_parameter )
+
 ## Errors
 ### 0xe0
 * description: unknown opcode
