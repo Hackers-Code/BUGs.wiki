@@ -236,7 +236,7 @@
 * description: set angle
 * sender: client
 * socket: UDP
-* parameters: 1 byte ( uint8, angle )
+* parameters: 1 byte ( int8, angle, if angle > 0 server will add 2 to angle, if angle < 0 server will subtract 2 from angle )
 
 ## Warfare
 
