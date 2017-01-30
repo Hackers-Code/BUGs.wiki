@@ -252,10 +252,16 @@
 * parameters: 4 byte ( uint32, count ) + $count * { 1 byte ( uint8, id ) + 1 byte ( uint8, usages ) }
 
 ### 0x42
-* description: use weapon
-* sender: server
+* description: select weapon
+* sender: client
 * socket: UDP
-* parameters: 1 byte ( uint8, weapon_id ) + 1 byte ( additional_parameter - power / worm_id )
+* parameters: 1 byte ( uint8, weapon_id )
+
+### 0x43
+* description: use selected weapon
+* sender: client
+* socket: UDP
+* parameters: 1 byte ( parameter - power / worm_id )
 
 ## Errors
 ### 0xe0
