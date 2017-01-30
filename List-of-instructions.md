@@ -255,7 +255,7 @@
 * description: use weapon
 * sender: server
 * socket: UDP
-* parameters: 1 byte ( uint8, weapon_id ) + 1 byte ( additional_parameter )
+* parameters: 1 byte ( uint8, weapon_id ) + 1 byte ( additional_parameter - power / worm_id )
 
 ## Errors
 ### 0xe0
