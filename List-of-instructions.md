@@ -232,6 +232,12 @@
 * socket: TCP
 * parameters: 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, player ) }
 
+### 0x3B
+* description: set angle
+* sender: client
+* socket: UDP
+* parameters: 1 byte ( uint8, angle )
+
 ## Warfare
 
 ## Errors
