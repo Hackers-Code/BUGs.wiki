@@ -249,7 +249,7 @@
 * description: send weapons
 * sender: server
 * socket: UDP
-* parameters: 4 byte ( uint32, count ) + $count * { 1 byte ( uint8, id ) + 1 byte ( uint8, usages ) }
+* parameters: 4 byte ( uint32, count ) + $count * { 1 byte ( uint8, id ) + 1 byte ( int8, usages ) }
 
 ### 0x42
 * description: select weapon
