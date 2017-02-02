@@ -263,6 +263,18 @@
 * socket: UDP
 * parameters: 1 byte ( parameter - power / worm_id )
 
+### 0x44
+* description: send select weapon
+* sender: server
+* socket: UDP
+* parameters: 1 byte ( uint8, weapon_id )
+
+### 0x45
+* description: send used weapon
+* sender: server
+* socket: UDP
+* parameters: 1 byte ( parameter - power / worm_id )
+
 ## Errors
 ### 0xe0
 * description: unknown opcode
