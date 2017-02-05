@@ -4,7 +4,7 @@
 1. [Server instructions](#server-instructions)
 1. [Room instructions](#room-instructions)
 1. [Game instructions](#game-instructions)
-1. [Warfare instructions]#warfare)
+1. [Warfare instructions](#warfare)
 1. [Errors](#errors)
 
 ## Client instructions
