@@ -1,6 +1,6 @@
 # List of instructions
 ## Table of contents
-1. [Client instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#client-instructions)
+1. [Client instructions](#client-instructions)
 1. [Server instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#server-instructions)
 1. [Room instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#room-instructions)
 1. [Game instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#game-instructions)
