@@ -1,0 +1,11 @@
+# List of weapons
+* No weapon (id:0)
+* Worm change (id:1)
+* Pass round (id:2)
+* Bazooka (id:3)
+* Grenade (id:4)
+* Shotgun (id:5)
+* Baseball (id:6)
+* Dynamite (id:7)
+* Revolver (id:8)
+* Holy hand grenade (id:9)
