@@ -1,4 +1,4 @@
-Welcome to the Creepy-crawlies wiki.
+Welcome to the BUGs: The Game wiki.
 
 # Table of contents
 1. [Protocol](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions)
