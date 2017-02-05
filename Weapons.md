@@ -1,6 +1,6 @@
 # List of weapons
-* No weapon (id:0)
-* Worm change (id:1)
+0. No weapon (id:0)
+1. Worm change (id:1)
 * Pass round (id:2)
 * Bazooka (id:3)
 * Grenade (id:4)
