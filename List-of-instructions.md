@@ -1,11 +1,11 @@
 # List of instructions
 ## Table of contents
 1. [Client instructions](#client-instructions)
-1. [Server instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#server-instructions)
-1. [Room instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#room-instructions)
-1. [Game instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#game-instructions)
-1. [Warfare instructions](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#warfare)
-1. [Errors](https://github.com/Hackers-Code/Creepy-crawlies/wiki/List-of-instructions#errors)
+1. [Server instructions](#server-instructions)
+1. [Room instructions](#room-instructions)
+1. [Game instructions](#game-instructions)
+1. [Warfare instructions]#warfare)
+1. [Errors](#errors)
 
 ## Client instructions
 ### 0x00
