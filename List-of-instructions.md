@@ -4,7 +4,7 @@
 1. [Server instructions](#server-instructions)
 1. [Room instructions](#room-instructions)
 1. [Game instructions](#game-instructions)
-1. [Warfare instructions](#warfare)
+1. [Warfare instructions](#warfare-instructions)
 1. [Errors](#errors)
 
 ## Client instructions
@@ -239,7 +239,7 @@
 * socket: UDP
 * parameters: 1 byte ( int8, angle, if angle > 0 server will add 2 to angle, if angle < 0 server will subtract 2 from angle )
 
-## Warfare
+## Warfare instructions
 ### 0x40
 * description: get weapons
 * sender: client
