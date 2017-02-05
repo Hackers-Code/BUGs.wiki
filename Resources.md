@@ -2,7 +2,7 @@
 
 Currently the only supported resources are maps.
 
-Resources are available at [game HTTP server](http://185.84.136.151:31338)
+Resources are available at [game HTTP server](http://bugs.hackers-code.boakgp.hekko24.pl)
 
 Routings:
 
