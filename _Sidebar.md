@@ -1,2 +1,2 @@
-1. Protocol
+1. Protocol  
     Client Instructions
