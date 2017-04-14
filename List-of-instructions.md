@@ -92,7 +92,7 @@
 * description: set game physics ( optional )
 * sender: client
 * socket: TCP
-* parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( uint16, jump height ) + 2 bytes ( uint16, max speed Y ) + 2 bytes ( uint16, max speed X)
+* parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y ) + 2 bytes ( uint16, max speed X)
 
 ### 0x23
 * description: set game physics status
