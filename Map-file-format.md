@@ -42,7 +42,7 @@
 ### Polygon
 0x05 + ( uint8, points ) + points * [ ( uint32BE, x ) + ( uint32BE, y ) ]
 
-or
+**or**
 ### Block
 0x02 + ( uint8, type ) 
 if(type === 0 )
