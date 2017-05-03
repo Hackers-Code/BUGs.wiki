@@ -1,6 +1,6 @@
 # Resources
 
-Currently the only supported resources are maps.
+Currently supported resources are maps and weapons.
 
 Resources are available at [game HTTP server](http://bugs.hackers-code.boakgp.hekko24.pl)
 
