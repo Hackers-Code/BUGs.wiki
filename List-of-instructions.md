@@ -9,7 +9,8 @@
 
 Opcode | Name | Sender| Socket | Parameters
 --- | --- | --- | --- | ---
-0x00 | Kick from server | Server | TCP |<ol><li>uint8 - length</li><li>length bytes - reason</li></ol>
+0x00 | Kick from server | Server | TCP |<ol><li>uint8 - length</li><li>{length bytes} - reason</li></ol>
+0x01 | Reserve nickname | Client | TCP |<ol><li>20 bytes - nickname</li></ol>
 
 ## Client instructions
 ### 0x00
