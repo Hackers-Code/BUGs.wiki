@@ -139,6 +139,15 @@
 <tr>
 <th colspan="5">Room instructions</th>
 </tr>
+<tr>
+<th colspan="5">Game instructions</th>
+</tr>
+<tr>
+<th colspan="5">Warfare instructions</th>
+</tr>
+<tr>
+<th colspan="5">Errors</th>
+</tr>
 </table>
 
 ### 0x20
@@ -237,7 +246,6 @@
 * socket: TCP
 * parameters: 1 byte ( uint8, ready players ) + 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) + 3 bytes ( 3 x uint8, colour ) + 1 byte ( uint8, mask ) }
 
-## Game instructions
 ### 0x30
 * description: game started
 * sender: server
@@ -304,7 +312,6 @@
 * socket: UDP
 * parameters: 1 byte ( uint8, angle divided by 2 )
 
-## Warfare instructions
 ### 0x40
 * description: get weapons
 * sender: client
@@ -341,7 +348,6 @@
 * socket: UDP
 * parameters: 1 byte ( parameter - power / worm_id )
 
-## Errors
 ### 0xe0
 * description: unknown opcode
 * sender: server
