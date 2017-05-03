@@ -60,7 +60,7 @@ Client instructions
 <td>Client</td>
 <td>TCP</td>
 <td>
-_none_
+<i>none</i>
 </td>
 </tr>
 <tr>
@@ -103,7 +103,7 @@ _none_
 <td>Server</td>
 <td>UDP</td>
 <td>
-_none_
+<i>none</i>
 </td>
 </tr>
 <tr>
@@ -112,10 +112,11 @@ _none_
 <td>Server</td>
 <td>UDP</td>
 <td>
-_none_
+<i>none</i>
 </td>
 </tr>
 </table>
+
 ## Server instructions
 ### 0x10
 * description: list games looking for players
