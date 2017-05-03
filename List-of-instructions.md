@@ -264,9 +264,9 @@
 <td>TCP</td>
 <td>
 <ol>
-<li>uint8 - colour R</li>
-<li>uint8 - colour G</li>
-<li>uint8 - colour B</li>
+<li>uint8 - color R</li>
+<li>uint8 - color G</li>
+<li>uint8 - color B</li>
 <li>uint8 - mask</li>
 </ol>
 </td>
@@ -321,7 +321,7 @@
 <ol>
 <li>uint8 - id</li>
 <li>20 bytes - name</li>
-<li>3 x uint8 - colour</li>
+<li>3 x uint8 - color</li>
 <li>uint8 - mask</li>
 </ol>
 </li>
@@ -358,7 +358,7 @@
 {count} times:
 <ol>
 <li>uint8 - owner id</li>
-<li>uint8 - ngle divided by 2</li>
+<li>uint8 - angle divided by 2</li>
 <li>uint32 - X</li>
 <li>uint32 - Y</li>
 <li>uint8 - HP</li>
@@ -424,7 +424,7 @@
 </tr>
 <tr>
 <td>0x3A</td>
-<td>End of game, leaderboard ( from 1st place to last place )</td>
+<td>End of game, players from 1st place to last place</td>
 <td>Server</td>
 <td>TCP</td>
 <td>
