@@ -43,63 +43,79 @@ Client instructions
 </ol>
 </td>
 </tr>
+<tr>
+<td>0x02</td>
+<td>Reserve nickname status</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>boolean - status</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x03</td>
+<td>Leave lobby/game</td>
+<td>Client</td>
+<td>TCP</td>
+<td>
+_none_
+</td>
+</tr>
+<tr>
+<td>0x04</td>
+<td>Kick from lobby / game</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - length</li>
+<li>{length} bytes - reason</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x05</td>
+<td>Send unique ID</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint32 - id</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x06</td>
+<td>Start UDP</td>
+<td>Client</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>uint32 - id</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x07</td>
+<td>Start UDP</td>
+<td>Server</td>
+<td>UDP</td>
+<td>
+_none_
+</td>
+</tr>
+<tr>
+<td>0x08</td>
+<td>Keep alive UDP socket</td>
+<td>Server</td>
+<td>UDP</td>
+<td>
+_none_
+</td>
+</tr>
 </table>
-
-## Client instructions
-### 0x00
-* description: kick from server
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, length ) + $length bytes ( string, reason )
-
-### 0x01
-* description: reserve nickname
-* sender: client
-* socket: TCP
-* parameters: 20 bytes ( string, nickname )
-
-### 0x02
-* description: nickname status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
-
-### 0x03
-* description: leave lobby / game
-* sender: client
-* socket: TCP
-* parameters: none
-
-### 0x04
-* description: kick from lobby / game
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, length ), $length bytes ( string, reason )
-
-### 0x05
-* description: send id
-* sender: server
-* socket: TCP
-* parameters: 4 bytes ( uint32, id )
-
-### 0x06
-* description: start UDP
-* sender: client
-* socket: UDP
-* parameters: 4 bytes ( uint32, id )
-
-### 0x07
-* description: confirm UDP
-* sender: server
-* socket: UDP
-* parameters: none
-
-### 0x08
-* description: keep alive UDP socket
-* sender: server
-* socket: UDP
-* parameters: none
-
 ## Server instructions
 ### 0x10
 * description: list games looking for players
