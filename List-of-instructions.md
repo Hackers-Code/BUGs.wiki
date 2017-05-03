@@ -1,6 +1,5 @@
 # List of instructions
 ## Table of contents
-1. [Client instructions](#client-instructions)
 1. [Server instructions](#server-instructions)
 1. [Room instructions](#room-instructions)
 1. [Game instructions](#game-instructions)
@@ -115,21 +114,38 @@ Client instructions
 <i>none</i>
 </td>
 </tr>
+<tr>
+<th colspan="5">
+Server instructions
+</th>
+</tr>
+<tr>
+<td>0x10</td>
+<td>List games looking for players</td>
+<td>Client</td>
+<td>TCP</td>
+<td>
+<i>none</i>
+</td>
+</tr>
+<tr>
+<td>0x11</td>
+<td>List games looking for players</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint32 - count</li>
+<li>
+<ol>
+<li>uint32 - id</li>
+<li>20 bytes- name</li>
+</ol>
+</li>
+</ol>
+</td>
+</tr>
 </table>
-
-## Server instructions
-### 0x10
-* description: list games looking for players
-* sender: client
-* socket: TCP
-* parameters: none
-
-### 0x11
-* description: list games looking for players
-* sender: server
-* socket: TCP
-* parameters: 4 bytes ( uint32, count ) + $count * { 4 bytes ( uint32, id ) + 20 bytes ( string, name ) }
-
 ## Room instructions
 ### 0x20
 * description: create room
