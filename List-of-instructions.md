@@ -137,6 +137,7 @@ Server instructions
 <ol>
 <li>uint32 - count</li>
 <li>
+{count} times
 <ol>
 <li>uint32 - id</li>
 <li>20 bytes- name</li>
@@ -146,6 +147,7 @@ Server instructions
 </td>
 </tr>
 </table>
+
 ## Room instructions
 ### 0x20
 * description: create room
