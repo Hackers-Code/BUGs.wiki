@@ -7,10 +7,43 @@
 1. [Warfare instructions](#warfare-instructions)
 1. [Errors](#errors)
 
-Opcode | Name | Sender| Socket | Parameters
---- | --- | --- | --- | ---
-0x00 | Kick from server | Server | TCP |<ol><li>uint8 - length</li><li>{length bytes} - reason</li></ol>
-0x01 | Reserve nickname | Client | TCP |<ol><li>20 bytes - nickname</li></ol>
+<table>
+<tr>
+<th>Opcode</th>
+<th>Name</th>
+<th>Sender</th>
+<th>Socket</th>
+<th>Parameters</th>
+</tr>
+<tr>
+<td colspan="5">
+Client instructions
+</td>
+</tr>
+<tr>
+<td>0x00</td>
+<td>Kick from server</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - length</li>
+<li>{length bytes} - reason</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x01</td>
+<td>Reserve nickname</td>
+<td>Client</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>20 bytes - nickname</li>
+</ol>
+</td>
+</tr>
+</table>
 
 ## Client instructions
 ### 0x00
