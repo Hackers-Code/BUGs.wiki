@@ -1,10 +1,4 @@
 # List of instructions
-## Table of contents
-1. [Server instructions](#server-instructions)
-1. [Room instructions](#room-instructions)
-1. [Game instructions](#game-instructions)
-1. [Warfare instructions](#warfare-instructions)
-1. [Errors](#errors)
 
 <table>
 <tr>
@@ -15,9 +9,7 @@
 <th>Parameters</th>
 </tr>
 <tr>
-<th colspan="5">
-Client instructions
-</th>
+<th colspan="5">Client instructions</th>
 </tr>
 <tr>
 <td>0x00</td>
@@ -115,9 +107,7 @@ Client instructions
 </td>
 </tr>
 <tr>
-<th colspan="5">
-Server instructions
-</th>
+<th colspan="5">Server instructions</th>
 </tr>
 <tr>
 <td>0x10</td>
@@ -137,7 +127,7 @@ Server instructions
 <ol>
 <li>uint32 - count</li>
 <li>
-{count} times
+{count} times:
 <ol>
 <li>uint32 - id</li>
 <li>20 bytes- name</li>
@@ -146,9 +136,11 @@ Server instructions
 </ol>
 </td>
 </tr>
+<tr>
+<th colspan="5">Room instructions</th>
+</tr>
 </table>
 
-## Room instructions
 ### 0x20
 * description: create room
 * sender: client
