@@ -201,53 +201,88 @@
 </td>
 </tr>
 <tr>
-### 0x25
-* description: set game configuration status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
+<td>0x25</td>
+<td>Set game configuration status</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>boolean - status</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x26
-* description: join game
-* sender: client
-* socket: TCP
-* parameters: 4 bytes ( uint32, id ) + 1 byte ( uint8, length ) + $length bytes ( string, password ) 
+<td>0x26</td>
+<td>Join game</td>
+<td>client</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint32 - id</li>
+<li>uint8 - length</li>
+<li>{length} bytes - password</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x27
-* description: join game status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status ) + 1 byte ( uint8, player id )
+<td>0x27</td>
+<td>Join game status</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>boolean - status</li>
+<li>uint8 - player id</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x28
-* description: get lobby information
-* sender: client
-* socket: TCP
-* parameters: none
+<td>0x28</td>
+<td>Get lobby information</td>
+<td>Client</td>
+<td>TCP</td>
+<td><i>none</i></td>
 </tr>
 <tr>
-### 0x29
-* description: lobby information
-* sender: server
-* socket: TCP
-* parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y) + 2 bytes ( uint16, max speed X ) + 1 byte ( uint8, required players number )
+<td>0x29</td>
+<td>Lobby information</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint32 - map</li>
+<li>uint16 - gravity</li>
+<li>int16 - jump height</li>
+<li>uint16 - max speed Y</li>
+<li>uint16 - max speed X</li>
+<li>uint8 - required players number</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x2A
-* description: set character properties
-* sender: client
-* socket: TCP
-* parameters: 1 byte ( uint8, colour R ) + 1 byte ( uint8, colour G ) + 1 byte ( uint8, colour B ) + 1 byte ( uint8, mask )
+<td>0x2A</td>
+<td>set character properties</td>
+<td>client</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - colour R</li>
+<li>uint8 - colour G</li>
+<li>uint8 - colour B</li>
+<li>uint8 - mask</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x2B
-* description: set character properties status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
+<td>0x2B</td>
+<td>Set character properties status</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>boolean - status</li>
+</ol>
+</td>
 </tr>
 <tr>
 ### 0x2C
