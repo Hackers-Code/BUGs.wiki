@@ -157,28 +157,48 @@
 <td>Create room status</td>
 <td>Server</td>
 <td>TCP</td>
-<td>boolean - status</td>
+<td>
+<ol>
+<li>boolean - status</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x22
-* description: set game physics ( optional )
-* sender: client
-* socket: TCP
-* parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y ) + 2 bytes ( uint16, max speed X)
+<td>0x22</td>
+<td>Set game physics</td>
+<td>Client</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>2 bytes ( uint16, gravity )</li>
+<li>2 bytes ( int16, jump height )</li>
+<li>2 bytes ( uint16, max speed Y )</li>
+<li>2 bytes ( uint16, max speed X)</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x23
-* description: set game physics status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
+<td>0x23</td>
+<td>Set game physics status</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>boolean - status</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x24
-* description: set game configuration 
-* sender: client
-* socket: TCP
-* parameters: 4 bytes ( uint32, map ) + 1 byte ( uint8, players )
+<td>0x24</td>
+<td>Set game configuration</td>
+<td>Client</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint32 - map</li>
+<li>uint8 - players</li>
+</ol>
+</td>
 </tr>
 <tr>
 ### 0x25
