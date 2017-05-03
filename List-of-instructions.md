@@ -170,10 +170,10 @@
 <td>TCP</td>
 <td>
 <ol>
-<li>2 bytes ( uint16, gravity )</li>
-<li>2 bytes ( int16, jump height )</li>
-<li>2 bytes ( uint16, max speed Y )</li>
-<li>2 bytes ( uint16, max speed X)</li>
+<li>uint16 - gravity</li>
+<li>int16 - jump height</li>
+<li>uint16 - max speed Y</li>
+<li>uint16 - max speed X</li>
 </ol>
 </td>
 </tr>
