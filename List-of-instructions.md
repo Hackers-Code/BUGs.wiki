@@ -9,7 +9,8 @@
 
 Opcode | Name | Sender| Socket | Parameters
 --- | --- | --- | --- | ---
-0x00 | Kick from server | Server | TCP | 1 byte ( uint8, length ) + $length bytes ( string, reason )
+0x00 | Kick from server | Server | TCP | 1 byte ( uint8, length )
+$length bytes ( string, reason )
 
 ## Client instructions
 ### 0x00
