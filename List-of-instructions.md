@@ -148,6 +148,42 @@
 <tr>
 <th colspan="5">Errors</th>
 </tr>
+<tr>
+<td>0xe0</td>
+<td>Unknown opcode</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - length</li>
+<li>{length} bytes - message</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0xe1</td>
+<td>Bad parameters</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - length</li>
+<li>{length} bytes - message</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0xe2</td>
+<td>Server error</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - length</li>
+<li>{length} bytes - message</li>
+</ol>
+</td>
+</tr>
 </table>
 
 ### 0x20
@@ -347,21 +383,3 @@
 * sender: server
 * socket: UDP
 * parameters: 1 byte ( parameter - power / worm_id )
-
-### 0xe0
-* description: unknown opcode
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
-
-### 0xe1
-* description: bad parameters
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
-
-### 0xe2
-* description: server error
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, length ) + $length bytes ( string, message )
