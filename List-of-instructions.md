@@ -321,7 +321,7 @@
 <li>
 {count} times:
 <ol>
-<li>uin8 - id</li>
+<li>uint8 - id</li>
 <li>20 bytes - name</li>
 <li>3 x uint8 - colour</li>
 <li>uint8 - mask</li>
@@ -334,7 +334,195 @@
 <th colspan="5">Game instructions</th>
 </tr>
 <tr>
+<td>0x30</td>
+<td>Game started</td>
+<td>Server</td>
+<td>TCP</td>
+<td><i>none</i></td>
+</tr>
+<tr>
+<td>0x31</td>
+<td>Map loaded</td>
+<td>Client</td>
+<td>TCP</td>
+<td><i>none</i></td>
+</tr>
+<tr>
+<td>0x32</td>
+<td>Send game data</td>
+<td>Server</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>uint32 - tick</li>
+<li>uint32 - count</li>
+<li>
+{count} times:
+<ol>
+<li>uint8 - owner id</li>
+<li>uint8 - ngle divided by 2</li>
+<li>uint32 - X</li>
+<li>uint32 - Y</li>
+<li>uint8 - HP</li>
+<li>uint8 - worm id</li>
+<li>int16 - speed X</li>
+<li>int16 - speed Y</li>
+</ol>
+</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x33</td>
+<td>Next turn</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - worm</li>
+<li>uint8 - player</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x35</td>
+<td>Send time left</td>
+<td>Server</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>uint32 - tick</li>
+<li>uint8 - seconds</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x36</td>
+<td>End move</td>
+<td>Server</td>
+<td>TCP</td>
+<td><i>none</i></td>
+</tr>
+<tr>
+<td>0x37</td>
+<td>Jump</td>
+<td>Client</td>
+<td>UDP</td>
+<td><i>none</i></td>
+</tr>
+<tr>
+<td>0x38</td>
+<td>Move left switch</td>
+<td>Client</td>
+<td>UDP</td>
+<td><i>none</i></td>
+</tr>
+<tr>
+<td>0x39</td>
+<td>Move right switch</td>
+<td>Client</td>
+<td>UDP</td>
+<td><i>none</i></td>
+</tr>
+<tr>
+<td>0x3A</td>
+<td>End of game, leaderboard ( from 1st place to last place )</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint32 - count</li>
+<li>
+{count} times:
+<ol>
+<li>uint8 - player ID</li>
+</ol>
+</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x3B</td>
+<td>Set angle</td>
+<td>Client</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>uint8 - angle divided by 2</li>
+</ol>
+</td>
+</tr>
+<tr>
 <th colspan="5">Warfare instructions</th>
+</tr>
+<tr>
+<td>0x40</td>
+<td>Get weapons</td>
+<td>Client</td>
+<td>UDP</td>
+<td><i>none</i></td>
+</tr>
+<tr>
+<td>0x41</td>
+<td>Send weapons</td>
+<td>Server</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>uint32 - count</li>
+<li>
+{count} times:
+<ol>
+<li>uint8 - weapon ID</li>
+<li>int8 - usages</li>
+</ol>
+</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x42</td>
+<td>Select weapon</td>
+<td>Client</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>uint8 - weapon_id</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x43</td>
+<td>Use selected weapon</td>
+<td>Client</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>1 byte - parameter (depends on weapon selected)</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x44</td>
+<td>Send select weapon</td>
+<td>Server</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>uint8 - weapon_id</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x45</td>
+<td>Send used weapon</td>
+<td>Server</td>
+<td>UDP</td>
+<td>
+<ol>
+<li>1 byte - parameter (depends on weapon selected)</li>
+</ol>
+</td>
 </tr>
 <tr>
 <th colspan="5">Errors</th>
@@ -376,105 +564,3 @@
 </td>
 </tr>
 </table>
-
-### 0x30
-* description: game started
-* sender: server
-* socket: TCP
-* parameters: none
-
-### 0x31
-* description: map loaded
-* sender: client
-* socket: TCP
-* parameters: none
-
-### 0x32
-* description: send game data
-* sender: server
-* socket: UDP
-* parameters: 4 bytes ( uint32, tick ) + 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, owner id ) + 1 byte ( uint8, angle divided by 2 ) + 4 bytes ( uint32, x ) + 4 bytes( uint32, y ) + 1 byte ( uint8, HP ) + 1 byte ( uint8, worm id ) + 2 bytes ( int16, speed X) + 2 bytes ( int16, speed Y) }
-
-### 0x33
-* description: next turn
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, worm ) + 1 byte ( uint8, player )
-
-### 0x35
-* description: send time left
-* sender: server
-* socket: UDP
-* parameters: 4 bytes ( uint32, tick ) + 1 byte ( uint8, seconds )
-
-### 0x36
-* description: end move
-* sender: server
-* socket: TCP
-* parameters: none
-
-### 0x37
-* description: jump
-* sender: client
-* socket: UDP
-* parameters: none
-
-### 0x38
-* description: move left switch
-* sender: client
-* socket: UDP
-* parameters: none
-
-### 0x39
-* description: move right switch
-* sender: client
-* socket: UDP
-* parameters: none
-
-### 0x3A
-* description: end of game, send players ( 1st place - last place )
-* sender: server
-* socket: TCP
-* parameters: 4 bytes ( uint32, count ) + $count * { 1 byte ( uint8, player ) }
-
-### 0x3B
-* description: set angle
-* sender: client
-* socket: UDP
-* parameters: 1 byte ( uint8, angle divided by 2 )
-
-### 0x40
-* description: get weapons
-* sender: client
-* socket: UDP
-* parameters: none
-
-### 0x41
-* description: send weapons
-* sender: server
-* socket: UDP
-* parameters: 4 byte ( uint32, count ) + $count * { 1 byte ( uint8, id ) + 1 byte ( int8, usages ) }
-
-### 0x42
-* description: select weapon
-* sender: client
-* socket: UDP
-* parameters: 1 byte ( uint8, weapon_id )
-
-### 0x43
-* description: use selected weapon
-* sender: client
-* socket: UDP
-* parameters: 1 byte ( parameter - power / worm_id )
-
-### 0x44
-* description: send select weapon
-* sender: server
-* socket: UDP
-* parameters: 1 byte ( uint8, weapon_id )
-
-### 0x45
-* description: send used weapon
-* sender: server
-* socket: UDP
-* parameters: 1 byte ( parameter - power / worm_id )
