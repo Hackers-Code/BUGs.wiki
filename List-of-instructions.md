@@ -140,6 +140,124 @@
 <th colspan="5">Room instructions</th>
 </tr>
 <tr>
+<td>0x20</td>
+<td>Create room</td>
+<td>Client</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>20 bytes - name</li>
+<li>uint8 - length</li>
+<li>{length} bytes - password</li>
+</ol>
+</td>
+</tr>
+<tr>
+<td>0x21</td>
+<td>Create room status</td>
+<td>Server</td>
+<td>TCP</td>
+<td>boolean - status</td>
+</tr>
+<tr>
+### 0x22
+* description: set game physics ( optional )
+* sender: client
+* socket: TCP
+* parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y ) + 2 bytes ( uint16, max speed X)
+</tr>
+<tr>
+### 0x23
+* description: set game physics status
+* sender: server
+* socket: TCP
+* parameters: 1 byte ( boolean, status )
+</tr>
+<tr>
+### 0x24
+* description: set game configuration 
+* sender: client
+* socket: TCP
+* parameters: 4 bytes ( uint32, map ) + 1 byte ( uint8, players )
+</tr>
+<tr>
+### 0x25
+* description: set game configuration status
+* sender: server
+* socket: TCP
+* parameters: 1 byte ( boolean, status )
+</tr>
+<tr>
+### 0x26
+* description: join game
+* sender: client
+* socket: TCP
+* parameters: 4 bytes ( uint32, id ) + 1 byte ( uint8, length ) + $length bytes ( string, password ) 
+</tr>
+<tr>
+### 0x27
+* description: join game status
+* sender: server
+* socket: TCP
+* parameters: 1 byte ( boolean, status ) + 1 byte ( uint8, player id )
+</tr>
+<tr>
+### 0x28
+* description: get lobby information
+* sender: client
+* socket: TCP
+* parameters: none
+</tr>
+<tr>
+### 0x29
+* description: lobby information
+* sender: server
+* socket: TCP
+* parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y) + 2 bytes ( uint16, max speed X ) + 1 byte ( uint8, required players number )
+</tr>
+<tr>
+### 0x2A
+* description: set character properties
+* sender: client
+* socket: TCP
+* parameters: 1 byte ( uint8, colour R ) + 1 byte ( uint8, colour G ) + 1 byte ( uint8, colour B ) + 1 byte ( uint8, mask )
+</tr>
+<tr>
+### 0x2B
+* description: set character properties status
+* sender: server
+* socket: TCP
+* parameters: 1 byte ( boolean, status )
+</tr>
+<tr>
+### 0x2C
+* description: switch ready
+* sender: client
+* socket: TCP
+* parameters: none
+</tr>
+<tr>
+### 0x2D
+* description: switch ready status
+* sender: server
+* socket: TCP
+* parameters: 1 byte ( boolean, status )
+</tr>
+<tr>
+### 0x2E
+* description: list players in lobby
+* sender: client
+* socket: TCP
+* parameters: none
+</tr>
+<tr>
+### 0x2F
+* description: list players in lobby
+* sender: server
+* socket: TCP
+* parameters: 1 byte ( uint8, ready players ) + 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) + 3 bytes ( 3 x uint8, colour ) + 1 byte ( uint8, mask ) }
+</tr>
+<tr>
 <th colspan="5">Game instructions</th>
 </tr>
 <tr>
@@ -185,102 +303,6 @@
 </td>
 </tr>
 </table>
-
-### 0x20
-* description: create room
-* sender: client
-* socket: TCP
-* parameters: 20 bytes ( string, name ) + 1 byte ( uint8, length ) + $length bytes ( string, password )
-
-### 0x21
-* description: create room status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
-
-### 0x22
-* description: set game physics ( optional )
-* sender: client
-* socket: TCP
-* parameters: 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y ) + 2 bytes ( uint16, max speed X)
-
-### 0x23
-* description: set game physics status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
-
-### 0x24
-* description: set game configuration 
-* sender: client
-* socket: TCP
-* parameters: 4 bytes ( uint32, map ) + 1 byte ( uint8, players )
-
-### 0x25
-* description: set game configuration status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
-
-### 0x26
-* description: join game
-* sender: client
-* socket: TCP
-* parameters: 4 bytes ( uint32, id ) + 1 byte ( uint8, length ) + $length bytes ( string, password ) 
-
-### 0x27
-* description: join game status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status ) + 1 byte ( uint8, player id )
-
-### 0x28
-* description: get lobby information
-* sender: client
-* socket: TCP
-* parameters: none
-
-### 0x29
-* description: lobby information
-* sender: server
-* socket: TCP
-* parameters: 4 bytes ( uint32, map ) + 2 bytes ( uint16, gravity ) + 2 bytes ( int16, jump height ) + 2 bytes ( uint16, max speed Y) + 2 bytes ( uint16, max speed X ) + 1 byte ( uint8, required players number )
-
-### 0x2A
-* description: set character properties
-* sender: client
-* socket: TCP
-* parameters: 1 byte ( uint8, colour R ) + 1 byte ( uint8, colour G ) + 1 byte ( uint8, colour B ) + 1 byte ( uint8, mask )
-
-### 0x2B
-* description: set character properties status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
-
-### 0x2C
-* description: switch ready
-* sender: client
-* socket: TCP
-* parameters: none
-
-### 0x2D
-* description: switch ready status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
-
-### 0x2E
-* description: list players in lobby
-* sender: client
-* socket: TCP
-* parameters: none
-
-### 0x2F
-* description: list players in lobby
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, ready players ) + 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) + 3 bytes ( 3 x uint8, colour ) + 1 byte ( uint8, mask ) }
 
 ### 0x30
 * description: game started
