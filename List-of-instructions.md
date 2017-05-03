@@ -285,32 +285,50 @@
 </td>
 </tr>
 <tr>
-### 0x2C
-* description: switch ready
-* sender: client
-* socket: TCP
-* parameters: none
+<td>0x2C</td>
+<td>Switch ready</td>
+<td>Client</td>
+<td>TCP</td>
+<td><i>none</i></td>
 </tr>
 <tr>
-### 0x2D
-* description: switch ready status
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( boolean, status )
+<td>0x2D</td>
+<td>Switch ready status</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>boolean - status</li>
+</ol>
+</td>
 </tr>
 <tr>
-### 0x2E
-* description: list players in lobby
-* sender: client
-* socket: TCP
-* parameters: none
+<td>0x2E</td>
+<td>List players in lobby</td>
+<td>Client</td>
+<td>TCP</td>
+<td><i>none</i></td>
 </tr>
 <tr>
-### 0x2F
-* description: list players in lobby
-* sender: server
-* socket: TCP
-* parameters: 1 byte ( uint8, ready players ) + 4 bytes ( uint32, count ) + $count * { 1 byte( id ) + 20 bytes( name ) + 3 bytes ( 3 x uint8, colour ) + 1 byte ( uint8, mask ) }
+<td>0x2F</td>
+<td>List players in lobby</td>
+<td>Server</td>
+<td>TCP</td>
+<td>
+<ol>
+<li>uint8 - ready players</li>
+<li>uint32 - count</li>
+<li>
+{count} times:
+<ol>
+<li>uin8 - id</li>
+<li>20 bytes - name</li>
+<li>3 x uint8 - colour</li>
+<li>uint8 - mask</li>
+</ol>
+</li>
+</ol>
+</td>
 </tr>
 <tr>
 <th colspan="5">Game instructions</th>
