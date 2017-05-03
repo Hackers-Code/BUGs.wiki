@@ -1,5 +1,3 @@
-# List of instructions
-
 <table>
 <tr>
 <th>Opcode</th>
