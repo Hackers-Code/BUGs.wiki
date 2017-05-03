@@ -16,9 +16,9 @@
 <th>Parameters</th>
 </tr>
 <tr>
-<td colspan="5">
+<th colspan="5">
 Client instructions
-</td>
+</th>
 </tr>
 <tr>
 <td>0x00</td>
