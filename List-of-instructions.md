@@ -9,7 +9,7 @@
 
 Opcode | Name | Sender| Socket | Parameters
 --- | --- | --- | --- | ---
-0x00 | Kick from server | Server | TCP |<ol><li>1 byte ( uint8, length )</li><li>$length bytes ( string, reason )</li></ol>
+0x00 | Kick from server | Server | TCP |<ol><li>uint8 - length</li><li>length bytes - reason</li></ol>
 
 ## Client instructions
 ### 0x00
