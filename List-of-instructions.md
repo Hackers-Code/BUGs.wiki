@@ -7,6 +7,10 @@
 1. [Warfare instructions](#warfare-instructions)
 1. [Errors](#errors)
 
+Opcode | Name | Sender| Socket | Parameters
+--- | --- | --- | --- | ---
+0x00 | Kick from server | Server | TCP | 1 byte ( uint8, length ) + $length bytes ( string, reason )
+
 ## Client instructions
 ### 0x00
 * description: kick from server
